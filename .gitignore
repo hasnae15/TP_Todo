@@ -1,0 +1,25 @@
+﻿
+## Visual Studio
+
+.vs/
+
+bin/
+
+obj/
+
+*.user
+
+*.suo
+
+## Build results
+
+[Dd]ebug/
+
+[Rr]elease/
+
+## NuGet
+
+packages/
+
+*.nupkg
+
